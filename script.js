@@ -26,6 +26,9 @@ function reply(q) {
   if (q.includes("mosquito") || q.includes("baby") || q.includes("kid") || q.includes("spray"))
     return 'Green World spray is natural lemongrass, DEET-free, up to 5 hours. Kids 2+ can spray on skin and clothes; for babies, spray on clothes only. <a href="https://s.shopee.com.my/1BOidFvNN0" target="_blank">See the spray on Shopee</a>';
 
+  if (q.includes("delivery") || q.includes("shipping"))
+ return "Delivery fee and time are shown on the Shopee listing at checkout, because they depend on your area and vouchers.";
+  
   if (q.includes("price") || q.includes("how much"))
     return "Prices and vouchers can change, so please check the latest price on the Shopee listing.";
 
